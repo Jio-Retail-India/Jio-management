@@ -1,0 +1,10 @@
+java
+docker
+jenkins
+python
+docker
+sql
+dbms
+teraform
+AWs
+AZure
